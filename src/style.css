@@ -204,6 +204,9 @@ body {
 .ledger-row:nth-child(5) {
   animation-delay: 0.46s;
 }
+.ledger-row:nth-child(6) {
+  animation-delay: 0.58s;
+}
 @keyframes row-in {
   to {
     opacity: 1;

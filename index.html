@@ -128,7 +128,7 @@
       <section class="ledger" aria-label="What I've shipped, current state">
         <div class="ledger-head">
           <span>System</span><span>State</span><span>Evidence</span
-          ><span class="ledger-asof">As of Aug 2026</span>
+          ><span class="ledger-asof">As of Nov 2026</span>
         </div>
         <a
           class="ledger-row"
@@ -163,6 +163,15 @@
           >
           <span class="ledger-ev">46/46 eval profiles · 0 personal data</span>
         </a>
+        <a class="ledger-row" href="#verso">
+          <span class="ledger-sys">verso</span>
+          <span class="ledger-state"
+            ><i class="dot dot-live"></i>invite-only</span
+          >
+          <span class="ledger-ev"
+            >189 works · every value sourced · 0 prices sent to guests</span
+          >
+        </a>
         <a
           class="ledger-row"
           href="https://lopudmanagement.com"
@@ -179,7 +188,7 @@
 
       <!-- WORK — decision logs -->
       <section class="work">
-        <h2 class="work-h2">Four systems, four decisions.</h2>
+        <h2 class="work-h2">Five systems, five decisions.</h2>
         <p class="work-lede">
           Descriptions are cheap. What a CTO actually sells is judgment, so each
           entry below is the one hard call I made, what it cost, and how you can
@@ -333,6 +342,63 @@
               target="_blank"
               rel="noopener noreferrer"
               >inklingapp.org ↗</a
+            >
+          </footer>
+        </article>
+
+        <article class="log" id="verso">
+          <header class="log-head">
+            <h3 class="log-title">Verso</h3>
+            <p class="log-what">
+              Private registrar and market desk for a photography collection
+              held by three owners. Solo, one month.
+            </p>
+          </header>
+          <dl class="log-body">
+            <dt>Problem</dt>
+            <dd>
+              Art values are mostly guesses. The auction record is scattered
+              across houses, misspelled, partly behind member sign-ins, and full
+              of the same image in a different print — a lookalike that reads as
+              a comparable and isn't.
+            </dd>
+            <dt>The call</dt>
+            <dd>
+              The model reads; plain code decides. Claude turns invoices, lot
+              pages and alert emails into schema-checked fields, and a link it
+              returns survives only if the search actually returned it. Whether
+              a sale counts is a tested rule: only the same print — image,
+              process and size — sold more than six weeks after purchase sets a
+              value, and every value links to the sale behind it. Guests are
+              never sent a price; their queries are built from a field
+              allowlist.
+            </dd>
+            <dt>What it cost</dt>
+            <dd>
+              A less flattering total. Only 17 of 165 priced works have a
+              qualifying sale; the other 148 are carried at what was paid
+              instead of borrowing a lookalike's price. And members-only price
+              data had to arrive without anyone's password: a bookmarklet hands
+              over the page an owner is already viewing, and nothing else.
+            </dd>
+            <dt>Proof</dt>
+            <dd>
+              Live since 1 November and used by its three owners. 131 unit
+              tests, including the valuation rule and the source checks.
+              Desktop Lighthouse 98–100 on the five main pages, with photography
+              sized to the screen rather than degraded. Private by design; a
+              walkthrough is on request.
+            </dd>
+          </dl>
+          <footer class="log-foot">
+            <span class="log-stack"
+              >Next.js · React 19 · TypeScript · PostgreSQL · Cloudflare R2 ·
+              Claude</span
+            >
+            <a
+              class="log-link"
+              href="mailto:kolt@koltadams.com?subject=Verso%20walkthrough"
+              >Walkthrough on request →</a
             >
           </footer>
         </article>
